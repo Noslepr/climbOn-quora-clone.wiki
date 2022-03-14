@@ -1,1 +1,1 @@
-[![climb-On-database-schema.png](https://i.postimg.cc/RZQgv0sV/climb-On-database-schema.png)](https://postimg.cc/VJvqRzP3)
+[![climb-On-database-schema.png](https://i.postimg.cc/sD632VMy/climb-On-database-schema.png)](https://postimg.cc/fJ9G2Q7g)
