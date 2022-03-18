@@ -21,7 +21,6 @@ As a current user, logged-in user...
 - R: I want to be able to search the site for specific questions based on key words or categories.
 
 ## Categories
-- R: I want to be able to navigate to different categories so that I can just peruse questions belonging to my preferred category.
-
 As a current user, logged-in user...
+- R: I want to be able to navigate to different categories so that I can just peruse questions belonging to my preferred category.
 - U: I want to be able to assign different categories to my questions in hopes of getting my question answered by the right people.
