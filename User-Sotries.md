@@ -22,5 +22,6 @@ As a current user, logged-in user...
 
 ## Categories
 - R: I want to be able to navigate to different categories so that I can just peruse questions belonging to my preferred category.
+
 As a current user, logged-in user...
 - U: I want to be able to assign different categories to my questions in hopes of getting my question answered by the right people.
