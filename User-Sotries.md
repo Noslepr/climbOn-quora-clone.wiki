@@ -7,7 +7,7 @@
 As a current user, logged-in user...
 - C: I want to be able to submit a question for other users to be able to answer for me.
 - R: I want to be able to look through questions that interest me and find reliable answers to those questions.
-- U: After submitting a question, I want to be able to edit my question if I need to or reformat my question so if I think it is more likely to be answered.
+- U: After submitting a question, I want to be able to edit my question if I need to, or reformat my question so it is more likely to be answered.
 - D: I think that most questions should stay on the site, there are no stupid questions. But if I really think it necessary, I should be able to delete a question that I submitted.
 
 ## Answers
