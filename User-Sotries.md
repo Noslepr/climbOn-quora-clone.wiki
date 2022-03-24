@@ -1,7 +1,7 @@
 ## Users
 - C: When first navigating to the site, I will be able to create a new account and sign in to begin asking questions and looking at answers to questions
 - R: When navigating through the site I want to be able to see other users that have asked questions or submitted answers to questions.
-- U: As a logged in user I want to be able to edit parts of my account like my email, name, profile image, or credentials.
+- U: As a logged in user I want to be able to edit parts of my account like my profile image, or credentials.
 
 ## Questions
 As a current user, logged-in user...
